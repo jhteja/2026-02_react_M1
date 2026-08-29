@@ -1,11 +1,11 @@
 import React from 'react';
-import { NavBar } from './components/NavBar';
-import { ListaUsuarios } from './components/ListaUsuario';
+import { Encabezado } from './components/Encabezado';
+import { ListaUsuario } from './components/ListaUsuario';
 
 function App() {
   return (
     <div>
-      <NavBar />
+      <Encabezado />
       <main style={{ padding: '20px' }}>
         <ListaUsuario />
       </main>

@@ -139,4 +139,11 @@ export const usuarios = [
     profesion: "Bioinformatics Specialist",
     foto: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150",
   },
+  {
+    id: 21,
+    nombre: "Jaime Hernán Tejada",
+    email: "jtejada@noleimporta.org",
+    profesion: "Gobernación de Antioquia",
+    foto: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtfTptNAxY216ALbi_iiY6Q_qZ_eDKmskE8T-jF4KRJw&s",
+  },
 ];
